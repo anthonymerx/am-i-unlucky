@@ -1,5 +1,6 @@
 {
   "name": "am-i-unlucky",
+  "private": true,
   "version": "0.4.0",
   "description": "Exact drop-rate and pity math for gamers. Find out whether you're unlucky, or the system is.",
   "type": "module",
