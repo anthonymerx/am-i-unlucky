@@ -3,7 +3,7 @@
 **Exact drop-rate and pity math for gamers. Find out whether you're unlucky, or the system is.**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
-[![Live demo](https://img.shields.io/badge/live%20demo-antonsoo.github.io-6c7bff)](https://antonsoo.github.io/am-i-unlucky/)
+[![Live demo](https://img.shields.io/badge/live%20demo-anthonymerx.github.io-6c7bff)](https://anthonymerx.github.io/am-i-unlucky/)
 
 Players constantly ask "is 900 runs for a 1/512 drop unlucky?" or "how many pulls do I need to be 90% sure?" Answering that correctly needs real probability, and it gets genuinely hard once a pity system is involved — soft pity, hard pity, and 50/50 guarantees make the odds change every pull, so the "expected attempts = 1 / rate" formula everyone reaches for is simply wrong. Most calculators floating around either hard-code one specific game or fall back to Monte Carlo simulation with no stated error bar. This one computes exact probabilities wherever that's mathematically feasible, and says so — with sample sizes and confidence intervals — everywhere it has to fall back to simulation instead.
 
@@ -60,7 +60,7 @@ The bundled pity preset was an archetype nobody had checked. [`studies/paimon-pi
 ## Quickstart
 
 ```bash
-git clone https://github.com/antonsoo/am-i-unlucky.git
+git clone https://github.com/anthonymerx/am-i-unlucky.git
 cd am-i-unlucky && npm install
 npm run dev
 ```
@@ -212,4 +212,4 @@ Issues and PRs are welcome. Please keep `npm run lint`, `npm run typecheck`, and
 
 ---
 
-<sub>Part of [Officina](https://antonsoo.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/antonsoo).</sub>
+<sub>Part of [Officina](https://anthonymerx.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/anthonymerx).</sub>

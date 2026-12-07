@@ -6,13 +6,13 @@
   "type": "module",
   "author": "Anthony Mercer",
   "license": "MIT",
-  "homepage": "https://antonsoo.github.io/am-i-unlucky/",
+  "homepage": "https://anthonymerx.github.io/am-i-unlucky/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/antonsoo/am-i-unlucky.git"
+    "url": "git+https://github.com/anthonymerx/am-i-unlucky.git"
   },
   "bugs": {
-    "url": "https://github.com/antonsoo/am-i-unlucky/issues"
+    "url": "https://github.com/anthonymerx/am-i-unlucky/issues"
   },
   "keywords": [
     "probability",
