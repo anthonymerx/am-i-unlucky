@@ -208,7 +208,7 @@ Issues and PRs are welcome. Please keep `npm run lint`, `npm run typecheck`, and
 
 ## License
 
-[MIT](./LICENSE) © 2026 Anthony Mercer
+[MIT](./LICENSE) © 2026-2027 Anthony Mercer
 
 ---
 
